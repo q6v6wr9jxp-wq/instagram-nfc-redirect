@@ -1,14 +1,19 @@
 # Instagram NFC Redirect
 
-NFCタグから開いたURLをクッションページにして、Instagramアプリ内の `@sushi_dizasta` を即時で開くための静的サイトです。
+NFCタグから開いたURLをクッションページにして、Instagramアプリ内の指定IDを即時で開くための静的サイトです。
 
 ## 仕組み
 
-- 訪問直後に `instagram://user?username=sushi_dizasta` を開きます。
+- 訪問直後に各ページのInstagram IDへ `instagram://user?username=...` で開きます。
 - OSやブラウザが自動起動を止めた場合だけ、手動の「Instagramアプリで開く」ボタンを表示します。
 - Androidの手動ボタンでは、Chrome向けに `intent:` 形式でInstagramアプリを指定します。
-- アプリがない人向けに `https://www.instagram.com/sushi_dizasta/` のWebリンクも用意しています。
+- アプリがない人向けに `https://www.instagram.com/.../` のWebリンクも用意しています。
 - 計測タグ、外部CSS、外部JavaScript、画像は使っていません。
+
+## 公開URL
+
+- `@sushi_dizasta`: `https://q6v6wr9jxp-wq.github.io/instagram-nfc-redirect/`
+- `@mfnstargurl`: `https://q6v6wr9jxp-wq.github.io/instagram-nfc-redirect/mfnstargurl/`
 
 ## おすすめホスト
 
